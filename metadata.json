@@ -1,0 +1,6 @@
+{
+  "name": "Детский массаж Альбина",
+  "description": "Профессиональный детский массаж в Бишкеке от сертифицированного специалиста Альбины Мусурупбековой. Оздоровление, лечебный массаж, выезд на дом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
